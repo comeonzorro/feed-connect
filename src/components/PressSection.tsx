@@ -1,5 +1,5 @@
 import PressAudioCard from "@/components/PressAudioCard";
-import { europe1Interview } from "@/data/press";
+import { europe1Interview, europe1PressLinks } from "@/data/press";
 import { Button } from "@/components/ui/button";
 
 const PressSection = () => {
@@ -22,10 +22,7 @@ const PressSection = () => {
           }
           meta="Extrait sur FeedMe et l'initiative citoyenne (18:43 → 25:11)."
           audioSrc={europe1Interview.audioSrc}
-          links={[
-            { href: europe1Interview.episodeUrl, label: "Épisode complet ↗" },
-            { href: "/presse", label: "Toute la presse ↗" },
-          ]}
+          links={[...europe1PressLinks, { href: "/presse", label: "Toute la presse ↗" }]}
         />
 
         <div className="mt-8 text-center">

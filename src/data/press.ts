@@ -9,6 +9,9 @@ export type PressArticle = {
 export const pressIntro =
   "Revue de presse autour de FeedMe — l'application solidaire imaginée et lancée en 30 minutes pour faciliter le don de repas. Télévision, radio et presse écrite, en France et en Belgique.";
 
+const europe1InitiativesFranceUrl =
+  "https://www.europe1.fr/emissions/initiatives-en-france/feedme-lapplication-qui-permet-de-livrer-des-repas-non-consommes-a-des-personnes-dans-le-besoin-1248205";
+
 export const pressWritten: PressArticle[] = [
   {
     outlet: "France Info",
@@ -52,6 +55,13 @@ export const pressPodcastCards: PressArticle[] = [
   },
   {
     outlet: "Europe 1",
+    type: "Initiatives en France · 6 min 03",
+    title: "FeedMe — repas non consommés aux personnes dans le besoin",
+    excerpt: "Extrait monté par la rédaction (1er déc. 2026).",
+    href: europe1InitiativesFranceUrl,
+  },
+  {
+    outlet: "Europe 1",
     type: "Radio · 1er déc. 2026",
     title: "Europe Matin avec Yves Puget",
     excerpt: "Matinale 5h-7h — invité sur l'actualité et les initiatives citoyennes.",
@@ -89,4 +99,16 @@ export const europe1Interview = {
   audioSrc: "/media/europe1-2026-12-01/leo-le-coguic-europe1-interview.mp3",
   episodeUrl:
     "https://www.europe1.fr/emissions/europe-1-bonjour-0/5h-7h-europe-matin-avec-leo-le-coguic-et-yves-puget-1248265",
+  initiativesFranceUrl: europe1InitiativesFranceUrl,
 };
+
+export const europe1PressLinks = [
+  {
+    href: europe1InitiativesFranceUrl,
+    label: "Initiatives en France — extrait officiel (6 min 03) ↗",
+  },
+  {
+    href: europe1Interview.episodeUrl,
+    label: "Europe Matin — épisode complet ↗",
+  },
+] as const;

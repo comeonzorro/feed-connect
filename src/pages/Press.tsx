@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import PressAudioCard from "@/components/PressAudioCard";
 import {
   europe1Interview,
+  europe1PressLinks,
   pressIntro,
   pressPodcastCards,
   pressRelays,
@@ -119,16 +120,17 @@ const Press = () => {
               meta="Extrait sur FeedMe et l'initiative citoyenne · 7 min 28 (18:43 → 25:11)."
               audioSrc={europe1Interview.audioSrc}
               links={[
-                { href: europe1Interview.episodeUrl, label: "Épisode complet ↗" },
+                ...europe1PressLinks,
                 {
                   href: europe1Interview.audioSrc,
-                  label: "Télécharger MP3",
+                  label: "Télécharger MP3 (découpe locale)",
                   download: true,
                 },
               ]}
             />
             <p className="text-xs text-muted-foreground mt-2">
-              Europe 1 — interview (découpe 18:43 → 25:11)
+              Player : découpe locale 18:43 → 25:11 (7 min 28). Europe 1 publie aussi un extrait FeedMe
+              sur Initiatives en France (6 min 03).
             </p>
           </div>
 
