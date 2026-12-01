@@ -2,8 +2,8 @@ import { ArrowLeft } from "lucide-react";
 import Footer from "@/components/Footer";
 import PressAudioCard from "@/components/PressAudioCard";
 import {
+  europe1Initiatives,
   europe1Interview,
-  europe1PressLinks,
   pressIntro,
   pressPodcastCards,
   pressRelays,
@@ -107,31 +107,57 @@ const Press = () => {
             Radio &amp; podcasts
           </p>
 
-          <div className="mb-8">
-            <PressAudioCard
-              coverSrc={europe1Interview.coverSrc}
-              coverAlt="Europe 1 — Europe Matin, interview Léo Le Coguic"
-              outlet="Europe 1 · Europe Matin"
-              title={
-                <>
-                  Avec Yves Puget — 1<sup>er</sup> décembre 2026
-                </>
-              }
-              meta="Extrait sur FeedMe et l'initiative citoyenne · 7 min 28 (18:43 → 25:11)."
-              audioSrc={europe1Interview.audioSrc}
-              links={[
-                ...europe1PressLinks,
-                {
-                  href: europe1Interview.audioSrc,
-                  label: "Télécharger MP3 (découpe locale)",
-                  download: true,
-                },
-              ]}
-            />
-            <p className="text-xs text-muted-foreground mt-2">
-              Player : découpe locale 18:43 → 25:11 (7 min 28). Europe 1 publie aussi un extrait FeedMe
-              sur Initiatives en France (6 min 03).
-            </p>
+          <div className="grid lg:grid-cols-2 gap-6 mb-2">
+            <div>
+              <PressAudioCard
+                coverSrc={europe1Interview.coverSrc}
+                coverAlt="Europe 1 — Europe Matin, interview Léo Le Coguic"
+                outlet="Europe 1 · Europe Matin"
+                title={
+                  <>
+                    Avec Yves Puget — 1<sup>er</sup> décembre 2026
+                  </>
+                }
+                meta="Extrait 7 min 28 · invité 5h-7h (18:43 → 25:11)."
+                audioSrc={europe1Interview.audioSrc}
+                links={[
+                  {
+                    href: europe1Interview.episodeUrl,
+                    label: "Europe Matin — épisode complet ↗",
+                  },
+                  {
+                    href: europe1Interview.audioSrc,
+                    label: "Télécharger MP3 (découpe locale)",
+                    download: true,
+                  },
+                ]}
+              />
+              <p className="text-xs text-muted-foreground mt-2">Découpe locale alignée sur le replay Europe Matin.</p>
+            </div>
+            <div>
+              <PressAudioCard
+                coverSrc={europe1Initiatives.coverSrc}
+                coverAlt="Europe 1 — Initiatives en France, épisode FeedMe"
+                outlet="Europe 1 · Initiatives en France"
+                title="FeedMe — repas non consommés aux personnes dans le besoin"
+                meta="Extrait officiel 6 min 03 · 1er décembre 2026."
+                audioSrc={europe1Initiatives.audioSrc}
+                links={[
+                  {
+                    href: europe1Initiatives.pageUrl,
+                    label: "Fiche Europe 1 ↗",
+                  },
+                  {
+                    href: europe1Initiatives.audioSrc,
+                    label: "Télécharger MP3",
+                    download: true,
+                  },
+                ]}
+              />
+              <p className="text-xs text-muted-foreground mt-2">
+                Extrait monté par la rédaction — flux Audiomeans Initiatives en France.
+              </p>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-6 mb-8">

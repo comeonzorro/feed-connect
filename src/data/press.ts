@@ -95,11 +95,17 @@ export const pressRelays: { href: string; label: string }[] = [
 ];
 
 export const europe1Interview = {
-  coverSrc: "/media/europe1-2026-12-01/leo-le-coguic-europe1-interview-cover.jpg",
+  coverSrc: "/media/europe1-2026-12-01/europe1-bonjour-square.jpg",
   audioSrc: "/media/europe1-2026-12-01/leo-le-coguic-europe1-interview.mp3",
   episodeUrl:
     "https://www.europe1.fr/emissions/europe-1-bonjour-0/5h-7h-europe-matin-avec-leo-le-coguic-et-yves-puget-1248265",
   initiativesFranceUrl: europe1InitiativesFranceUrl,
+};
+
+export const europe1Initiatives = {
+  coverSrc: "/media/europe1-2026-12-01/leo-le-coguic-europe1-interview-cover.jpg",
+  audioSrc: "/media/europe1-2026-12-01/feedme-initiatives-en-france-2026-12-01.mp3",
+  pageUrl: europe1InitiativesFranceUrl,
 };
 
 export const europe1PressLinks = [
