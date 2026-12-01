@@ -30,6 +30,9 @@ const Header = ({ onStartClick }: HeaderProps) => {
           <a href="#features" className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium">
             Fonctionnalités
           </a>
+          <a href="/presse" className="text-muted-foreground hover:text-foreground transition-colors text-sm font-medium">
+            Presse
+          </a>
         </nav>
         
         <Button variant="hero" size="default" onClick={onStartClick}>

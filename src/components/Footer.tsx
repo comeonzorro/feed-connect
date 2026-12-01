@@ -24,6 +24,9 @@ const Footer = () => {
             <a href="#contact" className="text-muted-foreground hover:text-foreground transition-colors">
               Contact
             </a>
+            <a href="/presse" className="text-muted-foreground hover:text-foreground transition-colors">
+              Presse
+            </a>
             <a href="/support" className="text-muted-foreground hover:text-foreground transition-colors">
               Assistance
             </a>
